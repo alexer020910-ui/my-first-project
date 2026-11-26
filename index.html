@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Світ ігор — мій перший сайт</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #111827; color: #f3f4f6; font-family: Arial, sans-serif; line-height: 1.6; }
+    header, main, footer { width: min(100% - 2rem, 960px); margin: auto; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.5rem 0; flex-wrap: wrap; }
+    .logo { font-size: 1.15rem; font-weight: bold; color: #a5f3d1; }
+    nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+    a { color: #a5f3d1; }
+    nav a { color: #e5e7eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 3px solid #a5f3d1; outline-offset: 4px; }
+    .hero { padding: 4rem 0 3rem; }
+    .tag { color: #a5f3d1; font-weight: bold; }
+    h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); line-height: 1.1; margin: .5rem 0 1rem; }
+    .hero p { max-width: 600px; color: #d1d5db; font-size: 1.15rem; }
+    .button { display: inline-block; background: #a5f3d1; color: #10221b; padding: .7rem 1.2rem; border-radius: .5rem; font-weight: bold; text-decoration: none; }
+    h2 { margin-top: 2.5rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem; }
+    article { background: #202b3d; padding: 1.2rem; border-radius: .8rem; }
+    article h3 { margin-top: 0; }
+    footer { border-top: 1px solid #475569; margin-top: 3rem; padding: 1.5rem 0; color: #d1d5db; }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="logo">Світ ігор</span>
+    <nav aria-label="Головне меню">
+      <a href="#about">Про сайт</a>
+      <a href="#games">Ігри</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="about">
+      <span class="tag">Мій перший вебпроєкт</span>
+      <h1>Відкривай нові ігрові світи</h1>
+      <p>Вітаю! Це сайт для тих, хто любить відеоігри, пригоди та гру з друзями. Тут я збиратиму ідеї та розповідатиму про цікаві ігри.</p>
+      <a class="button" href="#games">Переглянути ігри</a>
+    </section>
+    <section id="games">
+      <h2>Що можна знайти на сайті</h2>
+      <div class="cards">
+        <article><h3>Пісочниці</h3><p>Будуй, досліджуй і створюй власні історії у світі Minecraft.</p></article>
+        <article><h3>Пригоди</h3><p>Відкривай незнайомі місця та долай випробування в нових ігрових світах.</p></article>
+        <article><h3>Ігри з друзями</h3><p>Обирай спільні пригоди, у яких можна співпрацювати або змагатися.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>Мій перший сайт про відеоігри · Олександр</footer>
+</body>
+</html>
