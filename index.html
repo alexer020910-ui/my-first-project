@@ -4,9 +4,54 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Світ ігор</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Вітаю на моєму сайті про ігри!</h1>
-  <p>Це мій перший вебпроєкт, присвячений відеоіграм.</p>
+
+  <header class="header">
+    <div class="logo">🎮</div>
+    <div>
+      <h1>Світ ігор</h1>
+      <p class="slogan">Відкривай нові світи та знаходь улюблені ігри.</p>
+    </div>
+  </header>
+
+  <nav class="menu">
+    <ul>
+      <li><a href="#" class="active">Головна</a></li>
+      <li><a href="#about">Про ігри</a></li>
+      <li><a href="#cards">Популярні ігри</a></li>
+      <li><a href="#contacts">Контакти</a></li>
+    </ul>
+  </nav>
+
+  <main class="content">
+    <section class="hero" id="about">
+      <h2>Ласкаво просимо у світ ігор!</h2>
+      <p>Цей проєкт присвячений відеоіграм. Тут ти знайдеш інформацію про різні жанри, популярні ігри та ігрову спільноту.</p>
+      <a href="#cards" class="btn">Дізнатися більше</a>
+    </section>
+
+    <section class="cards" id="cards">
+      <article class="card">
+        <h3>Жанри ігор</h3>
+        <p>Пригоди, екшени, стратегії та симулятори. Кожен жанр пропонує свій стиль гри.</p>
+      </article>
+      <article class="card">
+        <h3>Популярні ігри</h3>
+        <p>Дізнавайся про відомі відеоігри, їхні особливості та цікаві світи.</p>
+      </article>
+      <article class="card">
+        <h3>Ігрова спільнота</h3>
+        <p>Гравці обговорюють ігри, діляться досвідом і разом беруть участь у змаганнях.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <p>&copy; 2026 Гончаренко Олександр, 11 клас</p>
+    <p>GitHub: alexer020910-ui</p>
+  </footer>
+
 </body>
 </html>

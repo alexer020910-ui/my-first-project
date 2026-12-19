@@ -1,0 +1,82 @@
+:root {
+  --main: #263B73;   /* основний колір */
+  --menu: #172447;   /* колір меню */
+  --accent: #F5B942; /* акцентний колір */
+  --bg: #F2F4FA;     /* фон сторінки */
+  --text: #20283A;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Verdana, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Шапка */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 40px;
+  background: var(--main);
+  color: white;
+}
+.logo { font-size: 52px; font-weight: bold; }
+.slogan { opacity: 0.9; }
+
+/* Меню */
+.menu { background: var(--menu); }
+.menu ul {
+  display: flex;
+  list-style: none;
+  padding: 0 40px;
+}
+.menu a {
+  display: block;
+  padding: 14px 20px;
+  color: white;
+  text-decoration: none;
+}
+.menu a:hover,
+.menu a.active { background: var(--accent); color: var(--text); }
+
+/* Основний вміст */
+.content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+.hero { text-align: center; margin-bottom: 40px; }
+.hero h2 { font-size: 32px; margin-bottom: 12px; }
+.btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px 28px;
+  background: var(--accent);
+  color: var(--text);
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+/* Підвал */
+.footer {
+  text-align: center;
+  padding: 24px;
+  background: var(--text);
+  color: #cbd5e0;
+}
